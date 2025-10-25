@@ -1,0 +1,9 @@
+##fileformat=VCFv4.2
+##source=sample
+##reference=hg38
+#CHROM  POS     ID      REF     ALT     QUAL    FILTER  INFO
+1       55516888        rs367896724     C       T       .       .       .
+1       55019017        rs121913529     G       A       .       .       .
+17      41223094        BRCA1:c.68_69delAG       AG      A       .       .       .
+7       140453136       EGFR:c.2573T>G        T       G       .       .       .
+12      25398285        KRAS:c.35G>A        G       A       .       .       .

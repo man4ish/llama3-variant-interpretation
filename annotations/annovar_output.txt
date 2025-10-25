@@ -1,0 +1,6 @@
+Chr     Start   End     Ref     Alt     Gene.refGene    Func.refGene    ExonicFunc.refGene    AAChange.refGene    ClinVar_20220320    gnomAD_AF
+1       55516888        55516888        C       T       GENE1   exonic  nonsynonymous_SNV     GENE1:p.Val100Met    benign  0.001
+1       55019017        55019017        G       A       GENE2   exonic  nonsynonymous_SNV     GENE2:p.Gly200Ser    pathogenic  0.002
+17      41223094        41223094        AG      A       BRCA1   exonic  frameshift_variant    BRCA1:p.Ser23fs      pathogenic  0.0001
+7       140453136       140453136       T       G       EGFR    exonic  nonsynonymous_SNV     EGFR:p.Leu858Arg     uncertain_significance  0.0005
+12      25398285       25398285        G       A       KRAS    exonic  nonsynonymous_SNV     KRAS:p.Gly12Asp      likely_pathogenic  0.0003

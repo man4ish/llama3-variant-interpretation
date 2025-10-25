@@ -1,0 +1,6 @@
+#Uploaded_variation,Symbol,Consequence,IMPACT,CLIN_SIG,Existing_variation,AAChange.refGene,ClinVar_20220320,gnomAD_AF
+1_55516888_C/T,GENE1,missense_variant,MODERATE,benign,rs367896724,GENE1:p.Val100Met,benign,0.001
+1_55019017_G/A,GENE2,missense_variant,MODERATE,pathogenic,rs121913529,GENE2:p.Gly200Ser,pathogenic,0.002
+17_41223094_AG/A,BRCA1,frameshift_variant,HIGH,pathogenic,BRCA1:c.68_69delAG,BRCA1:p.Ser23fs,pathogenic,0.0001
+7_140453136_T/G,EGFR,missense_variant,MODERATE,uncertain_significance,EGFR:c.2573T>G,EGFR:p.Leu858Arg,uncertain_significance,0.0005
+12_25398285_G/A,KRAS,missense_variant,MODERATE,likely_pathogenic,KRAS:c.35G>A,KRAS:p.Gly12Asp,likely_pathogenic,0.0003

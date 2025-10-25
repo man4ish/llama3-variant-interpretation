@@ -1,0 +1,6 @@
+#Uploaded_variation	Gene	Symbol	Consequence	IMPACT	CLIN_SIG	Existing_variation	Feature_type	Feature	BIOTYPE
+1_55516888_C/T	1	GENE1	missense_variant	MODERATE	benign	rs367896724	Transcript	ENST00000335137	protein_coding
+1_55019017_G/A	1	GENE2	missense_variant	MODERATE	pathogenic	rs121913529	Transcript	ENST00000456328	protein_coding
+17_41223094_AG/A	17	BRCA1	frameshift_variant	HIGH	pathogenic	BRCA1:c.68_69delAG	Transcript	ENST00000357654	protein_coding
+7_140453136_T/G	7	EGFR	missense_variant	MODERATE	uncertain_significance	EGFR:c.2573T>G	Transcript	ENST00000275493	protein_coding
+12_25398285_G/A	12	KRAS	missense_variant	MODERATE	likely_pathogenic	KRAS:c.35G>A	Transcript	ENST00000256078	protein_coding
